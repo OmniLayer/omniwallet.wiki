@@ -1,7 +1,7 @@
 # Goals for consistent presentation and behavior
 The following guidelines should provide an appealing, efficient, effective user experience.
 
-## Pages
+## On All Pages
 
 1. Every action produces recognizable visible feedback asap
  * show spinner/progress bar when retrieving data
@@ -53,6 +53,12 @@ one of the refresh options can be the ‘auto’ option
  * use a different color for decimal digits in specific cases
  * use colors for positive/negative(-) values in number fields
  * suppress trailing decimal zeros (value amounts always have 2 decimal digits)
+1. Sidebar
+ * wallet functions always offered when signed in
+ * indicate the page the user is in (remove link for current page, grey out the other pages  (selected: #2b388f, roll over: #00acdd, off: #d0d2d3)
+   - Disable the link for the current page
+ * indicate future links, e.g. Bookmarks, Following (are these the same thing?)
+
 
 ## Input fields (Validation)
 1. provide actionable error feedback as soon as it can be detected
