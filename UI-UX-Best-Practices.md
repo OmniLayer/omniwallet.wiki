@@ -28,6 +28,7 @@ one of the refresh options can be the ‘auto’ option
 1. All confirmation modals use the same style UI/UX.
  * Asset page modals seem good ‘starting point’. 4 main titles
  * Title/Action, Data to review, Confirm/Cancel Button, Feedback/Message Data after confirm
+1. Split column headings across multiple lines to reduce column width
 1. Column headings for all tables/tabular lists are always visible
  * ex: history or trade page table headings
 1. all lists are sorted in an identifiable order
