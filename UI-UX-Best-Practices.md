@@ -70,4 +70,9 @@ one of the refresh options can be the ‘auto’ option
  * disable actions that can’t be performed
  * provide info/link for getting needed funds
 1. for (255 Character) text fields, show # of characters remaining as user types
-1. for numeric input fields, enforce correct number of decimal places (e.g. no decimal point or decimal digits 1. for integer values, up to 8 decimal digits for divisible properties)
+1. for numeric input fields, enforce correct number of decimal places (e.g. no decimal point or decimal digits for integer values, up to 8 decimal digits for divisible properties)
+1. when user is selecting a smart property from a dropdown list:
+ * sort as follows:
+   * alphabetically by SP name
+    * then in numerical property id order for instances of the same SP name
+ * provide a hover tooltip with SP details to help user identify the SP he wants
