@@ -16,6 +16,7 @@ one of the refresh options can be the ‘auto’ option
 1. Data persistence within the session
  * “Go Back” returns to the context that it came from - not the default results for the originating page
  * Browser Refresh button stays logged in etc..
+1. Provide a standard way to display available and reserved balances
 1. Show additional pertinent details on hover
  * example: Hover over trade offer gives popup/tooltip with relevant info. Can click for more.
  * example: History page, hover over tx or amount to see addresses (from -  to)
@@ -65,7 +66,8 @@ one of the refresh options can be the ‘auto’ option
 1. provide actionable error feedback as soon as it can be detected
 1. per http://unicode-table.com/en/#control-character, 0000 - 001F are control characters. They should not be accepted as text input, probably other values as well.
  * Seems already done?
-1. detect when there are insufficient, or no, funds for a user to perform an action, and
+1. detect when there are insufficient, or no, available funds for a user to perform an action, and
+ * include not yet confirmed transactions from the address when calculating available funds
  * provide a visual indication
  * disable actions that can’t be performed
  * provide info/link for getting needed funds
