@@ -3,7 +3,8 @@
 To support Int64 numbers on a ng-model property just add the attribute big-number to an input[text] making sure that no other directive overrides the ng-model value.
 
 **Validations**
-Validation the the input is a valid BigNumber comes by default, you can set min and max attribute to have the validated accordingly.
+
+Validating that the input is a valid BigNumber comes by default, you can set min and max attribute to have the validated accordingly.
 
 # BigNumber Manipulation
 
