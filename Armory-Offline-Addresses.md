@@ -1,16 +1,24 @@
 ## Adding an Armory Offline Address
 To add an armory offline address you need to have the public key of your address.
-To get it, open your armory wallet and double click the address to open the information window.
+To get it, you need to start Armory in Expert User mode.
 
-![](https://imagizer.imageshack.us/v2/727x682q50/674/dqRrjt.png)
+![](https://imagizer.imageshack.us/v2/1047x672q90/538/gzE90X.png)
 
-In the information window click View Address Keys
+Click on de "Lockboxes" button on the Main UI and then click "Select Public Key".
 
-![](https://imagizer.imageshack.us/v2/975x523q90/673/ZuKffe.png)
+![](https://imagizer.imageshack.us/v2/806x682q90/538/Cckq4l.png)
 
-Enter your password to unlock the wallet and copy the Public Key Hex. 
+Select your address by clicking the address book button.
 
-![](https://imagizer.imageshack.us/v2/675x300q90/913/l9QK6M.png)
+![](https://imagizer.imageshack.us/v2/656x468q90/908/3CxXNv.png)
+
+Check your address and click "Select Address button"
+
+![](https://imagizer.imageshack.us/v2/760x661q90/537/PqUeo1.png)
+
+Copy you Public Key from the text box and bring it to your online machine.
+
+![](https://imagizer.imageshack.us/v2/605x465q90/537/KVvctf.png)
 
 Login to Omniwallet. In the My Addresses tab you can add an Armory Offline Address from the "Add special" dropdown.
 
