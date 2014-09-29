@@ -40,6 +40,6 @@ When you select an offline address to send coins from, you will be presented wit
 
 After verifying the data is correct click "Yes, send my funds" to get the text for signing
 
-https://imagizer.imageshack.us/v2/1135x693q50/907/abDYNS.png
+![](https://imagizer.imageshack.us/v2/1135x693q50/907/abDYNS.png)
 
 You can now copy the text to a file or click save to download your transaction text to a file. Open that file on your Armory Offline Wallet in order to sign it.
