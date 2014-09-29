@@ -34,4 +34,12 @@ A symbol is displayed to identify the offline address.
 
 ## Sending coins from an Armory offline address
 
-When you select an offline address to send coins from you will be presented with an unsigned armory transaction after confirming you want to send your funds. You can then save the transaction to a file or copy the text yourself, and take that to your Armory offline computer for signing.
+When you select an offline address to send coins from, you will be presented with an unsigned armory transaction after confirming you want to send your funds. 
+
+![](https://imagizer.imageshack.us/v2/1135x673q90/661/eCzxWd.png)
+
+After verifying the data is correct click "Yes, send my funds" to get the text for signing
+
+https://imagizer.imageshack.us/v2/1135x693q50/907/abDYNS.png
+
+You can now copy the text to a file or click save to download your transaction text to a file. Open that file on your Armory Offline Wallet in order to sign it.
