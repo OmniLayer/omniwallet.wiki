@@ -43,3 +43,15 @@ After verifying the data is correct click "Yes, send my funds" to get the text f
 ![](https://imagizer.imageshack.us/v2/1135x673q90/538/o5NI4g.png)
 
 You can now copy the text to a file or click save to download your transaction text to a file. Open that file on your Armory Offline Wallet in order to sign it.
+
+When you have the Signed transaction, get it back to the Omniwallet and go to the send page to broadcast your transaction.
+
+![](https://imagizer.imageshack.us/v2/1064x552q90/661/q07y3N.png)
+
+You will need to select the corresponding address and click "Broadcast Transaction". On the modal presented paste your signed transaction text, and finally click "broadcast" to have your transaction sent to the network.
+
+![](https://imagizer.imageshack.us/v2/776x682q90/905/BMyDZl.png)
+
+If all the steps where taken correctly you will be presented with a success message, you can now check your transaction on the blockchain.
+
+![](https://imagizer.imageshack.us/v2/668x678q90/631/uDZBDN.png)
