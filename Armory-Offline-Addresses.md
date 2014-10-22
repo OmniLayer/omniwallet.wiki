@@ -1,3 +1,7 @@
+## Armory Version 
+Note: The following feature will only work with Armory Version 0.92 or greater.
+Earlier versions of Armory will not be able to recognize the unsigned transaction created below. 
+
 ## Adding an Armory Offline Address
 To add an armory offline address you need to have the public key of your address.
 To get it, you need to start Armory in Expert User mode.
