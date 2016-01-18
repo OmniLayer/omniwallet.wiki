@@ -8,4 +8,4 @@ Once you are logged in you should be greated with your Wallet ID:  Save this in 
 
 If you accidentally clicked away from initial display before saving your Wallet ID you can always see your Wallet ID in the top menu or under the 'Account Settings'  
 
-Now that your wallet is setup send some BTC to your address or you can import your own address to get started.
+Now that your wallet is setup send some BTC to your address or you can [import your own address](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org) to get started.
