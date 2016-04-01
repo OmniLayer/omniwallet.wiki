@@ -12,7 +12,7 @@ Guides and Information
  * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
  * [How do i Import / Restore a wallet backup](https://github.com/OmniLayer/omniwallet/wiki/How-do-i-Import---Restore-a-wallet-backup%3F)
 * General Questions
- * [How does Omniwallet protect my wallet](https://github.com/OmniLayer/omniwallet/wiki/wallet-protection)
+ * [How does Omniwallet protect my wallet](https://github.com/OmniLayer/omniwallet/wiki/Wallet-Protection)
  * [If I create a wallet on one computer, can I log into another computer and use it from there?](https://github.com/OmniLayer/omniwallet/wiki/If-I-create-a-wallet-on-one-PC,-can-I-log-into-another-PC-and-use-it-from-there%3F)
  * [How do I get an Omni/Maidsafe/Tether/Synero etc.. address](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-get-a-Mastercoin%5COmni%5CMaidsafe%5CTether%5CSynereo-etc..-Address)
  * [How to buy on the Distributed Exchange](https://github.com/OmniLayer/omniwallet/wiki/How-to-buy-on-the-Distributed-Exchange)
