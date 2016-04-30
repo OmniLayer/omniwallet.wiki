@@ -1,5 +1,7 @@
 How to export your Private key from Blockchain.info so you can import it into Omniwallet.org
 
+**Note: This guide is NOT applicable to blockchain.info's new  'Beta' Wallets. At this time we are working on a new way to support these wallets.**
+
 1. Login to blockchain.info 
 1. Click '**Import/Export**' link in the second header 
 1. Click '**I Understand**' to the advanced warning 
