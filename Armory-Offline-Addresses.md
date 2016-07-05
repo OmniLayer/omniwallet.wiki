@@ -1,5 +1,5 @@
 ## Armory Version 
-**Note:** The following feature will only work with **Armory Version 0.92 or greater**.
+**Note:** The following feature will only work with **Armory Version 0.93.3 or greater**.
 Earlier versions of Armory will not be able to recognize the unsigned transaction created below. 
 
 ## Adding an Armory Offline Address
@@ -8,7 +8,7 @@ To get it, you need to start Armory in Expert User mode.
 
 ![](https://imagizer.imageshack.us/v2/1047x672q90/909/3RuIFM.png)
 
-Click on de "Lockboxes" button on the Main UI and then click "Select Public Key".
+Click on the "Lockboxes" button on the Main UI and then click "Select Public Key".
 
 ![](https://imagizer.imageshack.us/v2/806x682q90/537/XbJZnj.png)
 
@@ -20,7 +20,7 @@ Check your address and click "Select Address button"
 
 ![](https://imagizer.imageshack.us/v2/810x661q90/674/D58CPp.png)
 
-Copy you Public Key from the text box and bring it to your online machine.
+Copy your Public Key from the text box and bring it to your online machine.
 
 ![](https://imagizer.imageshack.us/v2/655x465q90/661/siTbpo.png)
 
@@ -38,11 +38,7 @@ An icon is displayed to identify the offline address.
 
 ## Sending coins from an Armory offline address
 
-When you select an offline address to send coins from, you will be presented with an unsigned armory transaction after confirming you want to send your funds. 
-
-![](https://imagizer.imageshack.us/v2/1135x673q90/537/LS9lFU.png)
-
-After verifying the data is correct click "Yes, send my funds" to get the text for signing
+When you select an offline address to send coins from, you will be presented with an unsigned armory transaction after confirming you want to send your funds. After verifying the data is correct click "Send Funds" to get the text for signing
 
 ![](https://imagizer.imageshack.us/v2/1135x673q90/538/o5NI4g.png)
 
@@ -56,6 +52,4 @@ On the modal presented paste your signed transaction text, and finally click "br
 
 ![](https://imagizer.imageshack.us/v2/680x649q90/912/gP9uL6.png)
 
-If all the steps where taken correctly you will be presented with a success message, you can now check your transaction on the blockchain.
-
-![](https://imagizer.imageshack.us/v2/668x678q90/913/7NY22E.png)
+If all the steps were taken correctly you will be presented with a success message, you can now check your transaction on the blockchain.
