@@ -1,4 +1,4 @@
-Your Wallet ID and Password are the two keys needed to access your Omniwallet.  Generally if you loose these you'll loose access to your Omniwallet and any funds secured within it (unless you have the private keys backed up elsewhere). 
+Your Wallet ID and Password are the two keys needed to access your Omniwallet.  Generally if you lose these you'll lose access to your Omniwallet and any funds secured within it (unless you have the private keys backed up elsewhere). 
 
 Fortunately there is still some magic we can do behind the scenes to help you recover a lost/changed password.
 
