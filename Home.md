@@ -8,7 +8,7 @@ Guides and Information
  * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
  * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-QT-Bitcoin-core-and-Importing-to-Omniwallet.org)
  * [Exporting a Private Key from Blockchain.info and Importing to Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-Private-Key-from-Blockchain.info-and-Importing-to-Omniwallet.org)
- * [Converting between Compressed and Uncompressed Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Private-Keys)
+ * [Converting between Compressed and Uncompressed Addresses and Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Addresses-and-Private-Keys)
 * Exporting/Backups
  * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
  * [How do i Import / Restore a wallet backup](https://github.com/OmniLayer/omniwallet/wiki/How-do-i-Import---Restore-a-wallet-backup%3F)
