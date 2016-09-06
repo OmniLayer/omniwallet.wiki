@@ -8,6 +8,7 @@ Guides and Information
  * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
  * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-QT-Bitcoin-core-and-Importing-to-Omniwallet.org)
  * [Exporting a Private Key from Blockchain.info and Importing to Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-Private-Key-from-Blockchain.info-and-Importing-to-Omniwallet.org)
+ * [Converting between Compressed and Uncompressed Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Private-Keys)
 * Exporting/Backups
  * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
  * [How do i Import / Restore a wallet backup](https://github.com/OmniLayer/omniwallet/wiki/How-do-i-Import---Restore-a-wallet-backup%3F)
@@ -19,6 +20,7 @@ Guides and Information
  * [Omniwallet History and missing BTC transactions](https://github.com/OmniLayer/omniwallet/wiki/Omniwallet-History-and-missing-BTC-transactions)
  * [Synero AMP's and Wallets (Omniwallet, Electrum, etc..)](https://github.com/OmniLayer/omniwallet/wiki/Synero-AMP's-and-Wallets-(Omniwallet-Electrum-etc..))
 * Troubleshooting/Help
+ * [Help, After importing my private key and the address I get is different than what I expected!](https://github.com/OmniLayer/omniwallet/wiki/Help,-After-importing-my-private-key-and-the-address-I-get-is-different-than-what-I-expected!)
  * [Help, I accidentally deleted my address which wasn't backed up!](https://github.com/OmniLayer/omniwallet/wiki/Help,-I-accidentally-deleted-my-address-which-wasn't-backed-up!)
  * [Help, I changed my password and now I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-I-changed-my-password-and-now-I-can't-login!)
  * [Help, I lost my Wallet ID!](https://github.com/OmniLayer/omniwallet/wiki/Help,-I-lost-my-Wallet-ID!)
