@@ -1,0 +1,3 @@
+We sometimes get reports of users exporting a non multisig addresses private key from one of their other wallets and after importing it into Omniwallet the address that was imported is not the address they expected/wanted. This can happen when the other wallet exports the compressed/uncompressed version of the private key. Take a look at this article for more information and how to convert between the two:
+
+[Converting between Compressed and Uncompressed Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Private-Keys)
