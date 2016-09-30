@@ -26,4 +26,4 @@ Guides and Information
  * [Help, I lost my Wallet ID!](https://github.com/OmniLayer/omniwallet/wiki/Help,-I-lost-my-Wallet-ID!)
  * [Help, my password isn't working and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-my-password-isn't-working--I-can't-login)
  * [Help, my MFA code isn't working and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-my-mfa-code-isn't-working--I-can't-login)
- * [Help, I lost/broke my MFA device and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,i-lost-broke-my-mfa-device--I-can't-login)
+ * [Help, my MFA device is lost/broken and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-my-MFA-device-is-lost-broken-and-I-can't-login)
