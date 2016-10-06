@@ -4,6 +4,7 @@ Guides and Information
 * Getting Started
  * [Creating a new wallet](https://github.com/OmniLayer/omniwallet/wiki/Creating-a-new-Wallet)
  * [Creating/Using an Armory Offline Address](https://github.com/OmniLayer/omniwallet/wiki/Armory-Offline-Addresses)
+ * [Securing your Login with a compatible MFA Device](https://github.com/OmniLayer/omniwallet/wiki/secure-login-add-mfa-device)
 * Importing/finding private keys
  * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
  * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-QT-Bitcoin-core-and-Importing-to-Omniwallet.org)
