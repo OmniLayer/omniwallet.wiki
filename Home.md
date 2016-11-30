@@ -22,7 +22,7 @@ Guides and Information
  * [Omniwallet History and missing BTC transactions](https://github.com/OmniLayer/omniwallet/wiki/Omniwallet-History-and-missing-BTC-transactions)
  * [Synero AMP's and Wallets (Omniwallet, Electrum, etc..)](https://github.com/OmniLayer/omniwallet/wiki/Synero-AMP's-and-Wallets-(Omniwallet-Electrum-etc..))
  * [How do I move my MFA from one device to another](https://github.com/OmniLayer/omniwallet/wiki/omniwallet-move-mfa)
- * [Why does my Buy Offer get inverted on the OmniDex]((https://github.com/OmniLayer/omniwallet/wiki/omnidex-inverting-buyoffers)
+ * [Why does my Buy Offer get inverted on the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/omnidex-inverting-buyoffers)
 * Troubleshooting/Help
  * [Help, After importing my private key and the address I get is different than what I expected!](https://github.com/OmniLayer/omniwallet/wiki/Help,-After-importing-my-private-key-and-the-address-I-get-is-different-than-what-I-expected!)
  * [Help, I accidentally deleted my address which wasn't backed up!](https://github.com/OmniLayer/omniwallet/wiki/Help,-I-accidentally-deleted-my-address-which-wasn't-backed-up!)
