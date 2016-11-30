@@ -1,5 +1,5 @@
 ### Why Does Omniwallet automatically invert my Buy Offer into a Sell Offer?
-The short answer is that the Omni Protocol only understands Sell Offers.
+The short answer is that the Omni Protocol only understands and supports Sell Offers.
 
 Since most classical exchanges control all the assets/money you have with them, they can automatically fill any order type they support and you place. 
 
