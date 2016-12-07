@@ -3,5 +3,5 @@ However from time to time you may have an address not created in Omniwallet you 
 Follow the steps below to add it to your wallet. 
 
 1. Go to https://www.omniwallet.org and click 'Create a New Wallet' (or log into a wallet you have already created).
-1. Once you have logged into your wallet go to the 'My Address' page and click the 'Import Address with Private Key' Button.
+1. Once you have logged into your wallet go to the 'My Address' page and click the 'Add Address' button and select 'Import Address with Private Key'.
 1. Enter the private key you exported from your other wallet/source and in a few moments that address should be added to your wallet and displayed in the list below giving you access to your BTC and any Omni Protocol Properties on that address.
