@@ -2,7 +2,7 @@
 **This article has 3 sections - one for the new Blockchain.info wallets based of BIP39 seeds, one for classic wallet addresses imported into the new wallet and one for the classic old wallets.**
 
 
-##For Blockchain.info's newer wallets based of a recovery phrase
+##For Blockchain.info's newer wallets based off a recovery phrase
 _**Note:** Blockchain.info's new wallets make use of a bip39 recovery seed to generate **EVERY ADDRESS** and **PRIVATE KEY** in your Blockchain.info account. At this time it is not possible to extract only 1 address' private key so the only option is to make use of the recovery seed to gain access to the address that has your OmniTokens. Extreme care should be taken to perform the following steps on an airgapped/offline machine to preserve the possible integrity of your recovery seed. You may even want to consider this method a fallback/last resort and after completing the recovery actions discard all addresses/wallets/accounts and start a new Blockchain.info wallet._
 **You have been warned**
 
