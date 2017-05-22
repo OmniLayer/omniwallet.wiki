@@ -20,7 +20,7 @@ Note: Once a transaction has been broadcast nothing about it can be changed and 
 Every transaction that is broadcast gets submitted to the blockchain memory pool (mempool). The mempool is a collection of unconfirmed transactions that are waiting on the network to be mined/confirmed. When a transaction is mined it is removed from the unconfirmed mempool and becomes part of the next block on the blockchain. The unconfirmed mempool is constantly fluctuating in size. Generally, the more transactions in the mempool the higher the transaction cost needed to get a transaction confirmed sooner. [Click here to see current mempool statistics](https://blockchain.info/charts/mempool-count?timespan=1week)
 
 ## How to adjust the transaction speed
-When sending a transaction look for the pencil/edit icon next to the miners fee and click that to open the Miners Fee edit window. 
+When sending a transaction click the pencil/edit icon next to the Total Transaction Cost to open the Miners Fee edit window. 
  * <a href="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" target="_blank"><img src="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" alt="edit" width="700" height="500"></a>
 
 Simply choose the new transaction speed you wish to use and click Done to save the change.
