@@ -14,7 +14,7 @@ We then compute the recommended fee for your address to send a transaction at _N
 * _Fast_ tx's should confirm in 30-60 min
 * _Faster_ tx's should confirm in under 30 min.
  
-Note: Once a transaction has been broadcast the fee can not be changed.
+Note: Once a transaction has been broadcast nothing about it can be changed and it can not be removed.
 
 ## What is the mempool?
 Every transaction that is broadcast gets submitted to the blockchain memory pool. The memory pool (mempool) is a collection of unconfirmed transactions that are waiting on the network to be mined/confirm. When a transaction is mined it is removed from the unconfirmed mempool and becomes part of the next block on the blockchain. The unconfirmed mempool is constantly fluctuating in size. Generally, the more transactions in the mempool the higher the transaction cost needed to get a transaction confirmed sooner. [Click here to see the mempool statistics](https://blockchain.info/charts/mempool-count?timespan=1week)
