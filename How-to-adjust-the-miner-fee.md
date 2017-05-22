@@ -6,7 +6,7 @@ Omniwallet will then automatically update the miner fee displayed for your trans
 Every transaction has to pay a miner fee to be included in the blockchain (get confirmed).
 This fee is calculated based off the size of the transaction. 
 The size of a transaction is determined by a combination of the number of inputs and outputs the transaction uses. 
-Bitcoin outputs are used as inputs on the next transaction an address sends to pay the required Bitcoin miner fee, Omni Protocol transaction costs and if you are sending Bitcoin. 
+Bitcoin outputs from previous transactions are used as inputs to subsequent transaction an address sends to pay the required Bitcoin miner fee, Omni Protocol transaction costs and if you are sending Bitcoin. 
 
 ## How is the fee dynamically calculated?
 We use a few different sources to lookup recommended fee/Kb based on the current size of the mempool (see next section) which are averaged together. 
