@@ -20,16 +20,18 @@ Note: Once a transaction has been broadcast nothing about it can be changed and 
 Every transaction that is broadcast gets submitted to the blockchain memory pool (mempool). The mempool is a collection of unconfirmed transactions that are waiting on the network to be mined/confirmed. When a transaction is mined it is removed from the unconfirmed mempool and becomes part of the next block on the blockchain. The unconfirmed mempool is constantly fluctuating in size. Generally, the more transactions in the mempool the higher the transaction cost needed to get a transaction confirmed sooner. [Click here to see current mempool statistics](https://blockchain.info/charts/mempool-count?timespan=1week)
 
 ## How to adjust the transaction speed
-When sending a transaction click the pencil/edit icon next to the Total Transaction Cost to open the Miners Fee edit window. 
- * <a href="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" target="_blank"><img src="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" alt="edit" width="700" height="500"></a>
+When sending a transaction click the pencil/edit icon next to the _Total Transaction Cost_ to open the _Miner Fee_ edit window. 
 
-Simply choose the new transaction speed you wish to use and click Done to save the change.
- * ![Fee Chooser](https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/choose.png)
+<a href="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" target="_blank"><img src="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" alt="edit" width="700" height="500"></a>
+
+Simply choose the transaction speed, and corresponding miner fee you wish to use and click _Done_ to save the change.
+
+![Fee Chooser](https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/choose.png)
 
 ## How to set a custom fee
-Just like choosing between Normal, Fast and Faster, users have the option of selecting Custom and specifying their own fee. 
+Just like choosing between _Normal, Fast and Faster_, you can select _Custom_ and specifying your own fee. 
 
-**NOTE:** While users can choose to set any fee they wish, choosing a very low fee can result in a tx that may take longer to confirm or possibly never get confirmed. 
+**NOTE:** While you can choose to set any fee you wish, choosing a very low fee can result in a tx that may take longer to confirm or possibly never get confirmed. 
 
 ## Why do I see the error: "Your 'From Address' does not have enough BTC to complete this transaction. Please send at least "xxx.yyyyyy" BTC to cover the estimated Total transaction cost."
 Because every Omni Protocol transaction is, at it's base, a Bitcoin transaction, it is required to spend BTC to pay the applicable miners fee for transaction creation. This means your sending address needs to have enough BTC to create the transaction. If it doesn't, you will see this error message which will tell you approximately how much BTC you need to create the tx.
