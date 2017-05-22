@@ -13,7 +13,7 @@ Every transaction that is broadcast starts out by going into the unconfirmed mem
 
 ## How to adjust the transaction speed
 When sending a transaction look for the pencil/edit icon next to the miners fee and click that to open the Miners Fee edit window. 
- * <a href="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png"><img src="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" alt="edit" width="700" height="500" target="_blank"></a>
+ * <a href="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" target="_blank"><img src="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" alt="edit" width="700" height="500"></a>
 
 Simply choose the new transaction speed you wish to use and click Done to save the change.
  * ![Fee Chooser](https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/choose.png)
