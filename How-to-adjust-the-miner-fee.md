@@ -1,5 +1,5 @@
 Omniwallet uses dynamic fee calculations to determine a recommended miner fee for your address to use when submitting a transaction. 
-This calculation is whenever you change the address submitting the transaction, or when sending Bitcoins, or change the amount of Bitcoin.
+This calculation is performed whenever you change the address submitting the transaction, or when sending Bitcoins you change the amount of Bitcoin being sent.
 Omniwallet will then automatically update the miner fee displayed for your transaction. 
 
 ## How does a transaction fee relate to my address?
