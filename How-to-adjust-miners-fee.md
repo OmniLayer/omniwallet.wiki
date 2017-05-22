@@ -1,23 +1,22 @@
 Omniwallet uses dynamic fee calculations to determine a recommended miners fee for your address to use. 
 This calculation is done any time you change the sending address or when sending Bitcoins you change the amount of Bitcoin you are sending and should automatically update the miners fee displayed for your transaction. 
 
-## How does a transaction fee relate to my address
-Every transaction has to have a miners fee in order for the network to relay it.  
-This fee is calculated based off the size of a transaction. 
+## How does a transaction fee relate to my address?
+Every transaction has to pay a miners fee to be included in the blockchain (get confirmed)
+This fee is calculated based off the size of the transaction. 
 The size of a transaction is determined by a combination of the number of inputs and outputs the transaction uses. 
-Every time a transaction is sent it consumes Bitcoin inputs and creates outputs. 
-These Bitcoin outputs are then used as inputs on the next transaction an address sends to pay the required miners fee, protocol transaction costs and if you are sending Bitcoin. 
+Bitcoin outputs are used as inputs on the next transaction an address sends to pay the required Bitcoin miners fee, Omni Protocol transaction costs and if you are sending Bitcoin. 
 
-## How is the fee dynamically calculated
-We use a few different sources to lookup recommended fee/Kb based on current network volume which are averaged together and then used to compute the recommended fee for your address to send a transaction at 
- _Normal, Fast and Faster_ speeds. 
+## How is the fee dynamically calculated?
+We use a few different sources to lookup recommended fee/Kb based on the current size of the mempool (see next section) which are averaged together. 
+We then compute the recommended fee for your address to send a transaction at _Normal, Fast and Faster_ speeds. 
 * _Normal_ tx's should confirm in 1-3 hours
 * _Fast_ tx's should confirm in 30-60 min
 * _Faster_ tx's should confirm in under 30 min.
  
 Note: Once a transaction has been broadcast the fee can not be changed.
 
-## What is the mempool
+## What is the mempool?
 Every transaction that is broadcast gets submitted to the blockchain memory pool. The memory pool (mempool) is a collection of unconfirmed transactions that are waiting on the network to be mined/confirm. When a transaction is mined it is removed from the unconfirmed mempool and becomes part of the next block on the blockchain. The unconfirmed mempool is constantly fluctuating in size. Generally, the more transactions in the mempool the higher the transaction cost needed to get a transaction confirmed sooner. [Click here to see the mempool statistics](https://blockchain.info/charts/mempool-count?timespan=1week)
 
 ## How to adjust the transaction speed
