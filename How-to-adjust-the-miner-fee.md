@@ -1,11 +1,11 @@
-Omniwallet uses dynamic fee calculations to determine a recommended miners fee for your address to use. 
-This calculation is done any time you change the sending address or when sending Bitcoins you change the amount of Bitcoin you are sending and should automatically update the miners fee displayed for your transaction. 
+Omniwallet uses dynamic fee calculations to determine a recommended miner fee for your address to use. 
+This calculation is done any time you change the sending address or when sending Bitcoins you change the amount of Bitcoin you are sending and should automatically update the miner fee displayed for your transaction. 
 
 ## How does a transaction fee relate to my address?
-Every transaction has to pay a miners fee to be included in the blockchain (get confirmed)
+Every transaction has to pay a miner fee to be included in the blockchain (get confirmed)
 This fee is calculated based off the size of the transaction. 
 The size of a transaction is determined by a combination of the number of inputs and outputs the transaction uses. 
-Bitcoin outputs are used as inputs on the next transaction an address sends to pay the required Bitcoin miners fee, Omni Protocol transaction costs and if you are sending Bitcoin. 
+Bitcoin outputs are used as inputs on the next transaction an address sends to pay the required Bitcoin miner fee, Omni Protocol transaction costs and if you are sending Bitcoin. 
 
 ## How is the fee dynamically calculated?
 We use a few different sources to lookup recommended fee/Kb based on the current size of the mempool (see next section) which are averaged together. 
@@ -34,4 +34,4 @@ Just like choosing between _Normal, Fast and Faster_, you can select _Custom_ an
 **NOTE:** While you can choose to set any fee you wish, choosing a very low fee can result in a tx that may take longer to confirm or possibly never get confirmed. 
 
 ## Why do I see the error: "Your 'From Address' does not have enough BTC to complete this transaction. Please send at least "xxx.yyyyyy" BTC to cover the estimated Total transaction cost."
-Because every Omni Protocol transaction is, at its base, a Bitcoin transaction, it is required to spend BTC to pay the applicable miners fee for transaction creation. This means your sending address needs to have enough BTC to create the transaction. If it doesn't, you will see this error message which will tell you approximately how much BTC should be on your sending address to create the tx. Transfer at least this much BTC to your sending address to continue. 
+Because every Omni Protocol transaction is, at its base, a Bitcoin transaction, it is required to spend BTC to pay the applicable miner fee for transaction creation. This means your sending address needs to have enough BTC to create the transaction. If it doesn't, you will see this error message which will tell you approximately how much BTC should be on your sending address to create the tx. Transfer at least this much BTC to your sending address to continue. 
