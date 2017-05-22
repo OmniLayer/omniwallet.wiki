@@ -13,13 +13,14 @@ Every transaction that is broadcast starts out by going into the unconfirmed mem
 
 ## How to adjust the transaction speed
 When sending a transaction look for the pencil/edit icon next to the miners fee and click that to open the Miners Fee edit window. 
- * ![edit](https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png)
+ * <a href="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png"><img src="https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/edit.png" alt="edit" width="700" height="500" target="_blank"></a>
 
-Simply choose the new transaction speed you wish to use and click Done to save the change. 
+Simply choose the new transaction speed you wish to use and click Done to save the change.
  * ![Fee Chooser](https://raw.githubusercontent.com/OmniLayer/omniwallet/master/www/assets/img/guides/fee/choose.png)
 
 ## How to set a custom fee
 Just like choosing between Normal, Fast and Faster, users have the option of selecting Custom and specifying their own fee. 
+
 **NOTE:** While users can choose to set any fee they wish, choosing a very low fee can result in a tx that may take longer to confirm or possibly never get confirmed. 
 
 ## Why do I see the error: "Your 'From Address' does not have enough BTC to complete this transaction. Please send at least "xxx.yyyyyy" BTC to cover the estimated Total transaction cost."
