@@ -3,7 +3,7 @@ This calculation is performed whenever you change the address submitting the tra
 Omniwallet will then automatically update the miner fee displayed for your transaction. 
 
 ## How does a transaction fee relate to my address?
-Every transaction has to pay a miner fee to be included in the blockchain (get confirmed)
+Every transaction has to pay a miner fee to be included in the blockchain (get confirmed).
 This fee is calculated based off the size of the transaction. 
 The size of a transaction is determined by a combination of the number of inputs and outputs the transaction uses. 
 Bitcoin outputs are used as inputs on the next transaction an address sends to pay the required Bitcoin miner fee, Omni Protocol transaction costs and if you are sending Bitcoin. 
