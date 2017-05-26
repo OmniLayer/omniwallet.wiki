@@ -23,7 +23,7 @@ Guides and Information
   * [How to buy on the Distributed Exchange](https://github.com/OmniLayer/omniwallet/wiki/How-to-buy-on-the-Distributed-Exchange)
   * [Omniwallet History and missing BTC transactions](https://github.com/OmniLayer/omniwallet/wiki/Omniwallet-History-and-missing-BTC-transactions)
   * [Synero AMP's and Wallets (Omniwallet, Electrum, etc..)](https://github.com/OmniLayer/omniwallet/wiki/Synero-AMP's-and-Wallets-(Omniwallet-Electrum-etc..))
-  * [How do I move my MFA from one device to another](https://github.com/OmniLayer/omniwallet/wiki/omniwallet-move-mfa)
+  * [How do I move my MFA from one device to another](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-move-my-MFA-credentials-to-another-device)
   * [Why does my Buy Offer get inverted on the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/omnidex-inverting-buyoffers)
   * [Why does my MAID/AMP/Tether/etc... transaction require/cost BTC (Omni Protocol Cost)](https://github.com/OmniLayer/omniwallet/wiki/Omni-Protocol-Cost)
 * Troubleshooting/Help
