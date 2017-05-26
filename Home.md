@@ -5,7 +5,7 @@ Guides and Information
 * Getting Started
   * [Creating a new wallet](https://github.com/OmniLayer/omniwallet/wiki/Creating-a-new-Wallet)
   * [Creating/Using an Armory Offline Address](https://github.com/OmniLayer/omniwallet/wiki/Armory-Offline-Addresses)
-  * [Securing your Login with a compatible MFA Device](https://github.com/OmniLayer/omniwallet/wiki/secure-login-add-mfa-device)
+  * [Securing your Login with a compatible MFA Device](https://github.com/OmniLayer/omniwallet/wiki/How-to-add-a-compatible-MFA-Device-to-your-account-and-secure-your-Login)
   * [Using the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/using-the-omnidex)
   * [Setting Mining Fee](https://github.com/OmniLayer/omniwallet/wiki/How-to-adjust-the-miner-fee)
 * Importing/finding private keys
