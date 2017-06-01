@@ -26,6 +26,7 @@ Guides and Information
   * [How do I move my MFA from one device to another](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-move-my-MFA-credentials-to-another-device)
   * [Why does my Buy Offer get inverted on the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/omnidex-inverting-buyoffers)
   * [Why does my MAID/AMP/Tether/etc... transaction require/cost BTC (Omni Protocol Cost)](https://github.com/OmniLayer/omniwallet/wiki/Omni-Protocol-Cost)
+  * [How to send all my BTC in one transaction](https://github.com/Omnilayer/omniwallet/wiki/How-To-Send-All-My-BTC-From-One-Address)
 * Troubleshooting/Help
   * [Help, After importing my private key and the address I get is different than what I expected!](https://github.com/OmniLayer/omniwallet/wiki/Help,-After-importing-my-private-key-and-the-address-I-get-is-different-than-what-I-expected!)
   * [Help, I accidentally deleted my address which wasn't backed up!](https://github.com/OmniLayer/omniwallet/wiki/Help,-I-accidentally-deleted-my-address-which-wasn't-backed-up!)
