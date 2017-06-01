@@ -1,4 +1,4 @@
-### Why do I need to know more about Project names. I'm already using <My Favorite Project token> what more do I need to know?
+### Why do I need to know more about Project names. I'm already using 'My Favorite Project token' what more do I need to know?
 Did you know Project Names are not Unique? Because the Omni Protocol is Open anyone can create an asset at anytime and they can use whatever name they wish to for their project. 
 This means that it's possible for projects to have overlapping/conflicting names which may cause confusion. Some of these overlaps may be justified others may be intentionally trying to deceive users. So you, the user, need to make sure you are always working with the correct project by verifying the PropertyID. 
 
