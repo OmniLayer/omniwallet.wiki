@@ -25,7 +25,7 @@ _**Note:** Blockchain.info's new wallets make use of a bip39 recovery seed to ge
 1. Enter the private key you exported from blockchain.info and in a few moments that address should be added to your wallet and displayed in the list below giving you access to your BTC and any Omni Protocol Properties on that address.
 1. If the newly imported address does NOT match the address you are expecting try taking a look at this article: [After importing my private key and the address I get is different than what I expected!](https://github.com/OmniLayer/omniwallet/wiki/Help,-After-importing-my-private-key-and-the-address-I-get-is-different-than-what-I-expected!)
 
-##For Blockchain.info addresses imported into the New Blockchain.info Wallet from Blockchain.info's Classic Wallets
+## For Blockchain.info addresses imported into the New Blockchain.info Wallet from Blockchain.info's Classic Wallets
 
 1. Login to your wallet on Blockchain.info 
 1. Goto the 'Settings' Menu on the left
@@ -42,7 +42,7 @@ _**Note:** Blockchain.info's new wallets make use of a bip39 recovery seed to ge
 1. Enter the private key you exported from blockchain.info and in a few moments that address should be added to your wallet and displayed in the list below giving you access to your BTC and any Omni Protocol Properties on that address.
 1. If the newly imported address does NOT match the address you are expecting try taking a look at this article: [After importing my private key and the address I get is different than what I expected!](https://github.com/OmniLayer/omniwallet/wiki/Help,-After-importing-my-private-key-and-the-address-I-get-is-different-than-what-I-expected!)
 
-##For Blockchain.info Classic Wallets
+## For Blockchain.info Classic Wallets
 
 1. Login to your wallet on Blockchain.info 
 1. Click '**Import/Export**' link in the second header 
