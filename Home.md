@@ -11,7 +11,7 @@ Guides and Information
   * [Setting Mining Fee](https://github.com/OmniLayer/omniwallet/wiki/How-to-adjust-the-miner-fee)
 * Importing/finding private keys
   * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
-  * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-QT-Bitcoin-core-and-Importing-to-Omniwallet.org)
+  * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-Qt---Bitcoin-Core-and-importing-to-Omniwallet.org)
   * [Exporting a Private Key from Blockchain.info and Importing to Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-Private-Key-from-Blockchain.info-and-Importing-to-Omniwallet.org)
   * [Converting between Compressed and Uncompressed Addresses and Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Addresses-and-Private-Keys)
 * Exporting/Backups
