@@ -9,14 +9,15 @@ Guides and Information
   * [Securing your Login with a compatible MFA Device](https://github.com/OmniLayer/omniwallet/wiki/How-to-add-a-compatible-MFA-Device-to-your-account-and-secure-your-Login)
   * [Using the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/using-the-omnidex)
   * [Setting Mining Fee](https://github.com/OmniLayer/omniwallet/wiki/How-to-adjust-the-miner-fee)
-* Importing/finding private keys
-  * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
+* Recovering Tokens from other wallets
   * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-Qt---Bitcoin-Core-and-importing-to-Omniwallet.org)
   * [Exporting a Private Key from Blockchain.info and Importing to Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-Private-Key-from-Blockchain.info-and-Importing-to-Omniwallet.org)
-  * [Converting between Compressed and Uncompressed Addresses and Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Addresses-and-Private-Keys)
-* Exporting/Backups
+  * [Recovering funds stuck on a Trezor or Electrum address](https://github.com/OmniLayer/omniwallet/wiki/Recovering-funds-stuck-on-a-Trezor-or-Electrum-address)
+* Private Keys (Importing/Exporting/Backups/Conversions)
+  * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
   * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
   * [How do i Import / Restore a wallet backup](https://github.com/OmniLayer/omniwallet/wiki/How-do-i-Import---Restore-a-wallet-backup%3F)
+  * [Converting between Compressed and Uncompressed Addresses and Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Addresses-and-Private-Keys)
 * General Questions
   * [How does Omniwallet protect my wallet](https://github.com/OmniLayer/omniwallet/wiki/Wallet-Protection)
   * [If I create a wallet on one computer, can I log into another computer and use it from there?](https://github.com/OmniLayer/omniwallet/wiki/If-I-create-a-wallet-on-one-PC,-can-I-log-into-another-PC-and-use-it-from-there%3F)
