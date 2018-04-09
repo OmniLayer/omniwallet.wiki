@@ -4,11 +4,11 @@ Since Electrum has support for Recovering Trezor hardware wallet seeds we can us
 
 **Note**: Electrum may be able to use recovery seeds from other wallets but at the time of this writing only Trezor is known. Please Proceed with caution
 
-### Trezor
+### If your funds are on a Trezor address
 In order to recover funds from your Trezor you will need to use electrum. 
 It has support for restoring and using your backup seed. Please see this article for the initial setup process and then proceed below: https://www.buybitcoinworldwide.com/wallets/trezor/#restore-with-electrum
 
-### Electrum 2FA/Multisig Special Preparation Step (Generally if your Address starts with 3)
+### If your funds are on an Electrum 2FA address. Multisig Special Preparation Step (Generally if your Electrum Address starts with 3)
 Electrum wallets that use 2FA or a third party Multisig signing service will automatically 'append' an address onto your transaction before sending it. 
 This disrupts the normal flow of Omni protocol transactions and will cause your funds to be sent somewhere undesired so you must take the following special preparation steps to ensure funds are not sent somewhere unexpected and permanently lost. 
 
