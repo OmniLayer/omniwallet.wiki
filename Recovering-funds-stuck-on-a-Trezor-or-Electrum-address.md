@@ -1,5 +1,5 @@
 ## Using Send All to recover tokens stuck on a Trezor/Electrum Address
-The Omni protocol has a special send type called 'Send All' Which will sweep any and all tokens of a given ecosystem (Production or Test ecosystems) from 1 address to another specified address. 
+The Omni protocol has a special send type called 'Send All' Which will sweep any and all tokens of a given ecosystem (Production or Test ecosystems) from one address to another specified address. 
 Since Electrum has support for Recovering Trezor hardware wallet seeds we can use Electrum to create this special transaction which will recover/sweep all the stuck funds to an address of your choosing. 
 
 **Note**: Electrum may be able to use recovery seeds from other wallets but at the time of this writing only Trezor is known. Please Proceed with caution
