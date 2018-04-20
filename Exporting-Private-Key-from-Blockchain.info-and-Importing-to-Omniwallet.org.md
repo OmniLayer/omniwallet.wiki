@@ -2,16 +2,16 @@
 **This article has 3 sections - one for the new Blockchain.info wallets based of BIP39 seeds, one for classic wallet addresses imported into the new wallet and one for the classic old wallets.**
 
 
-##For Blockchain.info's newer wallets based off a recovery phrase
-_**Note:** Blockchain.info's new wallets make use of a bip39 recovery seed to generate **EVERY ADDRESS** and **PRIVATE KEY** in your Blockchain.info account. At this time it is not possible to extract only 1 address' private key so the only option is to make use of the recovery seed to gain access to the address that has your OmniTokens. Extreme care should be taken to perform the following steps on an airgapped/offline machine to preserve the possible integrity of your recovery seed. You may even want to consider this method a fallback/last resort and after completing the recovery actions discard all addresses/wallets/accounts and start a new Blockchain.info wallet._
+## For Blockchain.info's newer wallets based on a recovery phrase
+_**Note:** Blockchain.info's new wallets make use of a bip39 recovery seed to generate **EVERY ADDRESS** and **PRIVATE KEY** in your Blockchain.info account. At this time it is not possible to extract only 1 address' private key so the only option is to make use of the recovery seed to gain access to the address that has your OmniTokens. Extreme care should be taken to perform the following steps on an airgapped/offline machine to preserve the integrity of your recovery seed. You may even want to consider this method a fallback/last resort and after completing the recovery actions discard all addresses/wallets/accounts and start a new Blockchain.info wallet._
 **You have been warned**
 
-1. If you have not already got your Blockchain.info recovery seed/phrase you will need to login to your Blockchain.info account and navigate to the 'Security Center' and then click on the 'Phrase Backup' Option under Level 1 (**Note:** Once you backup the recovery phrase you will not be able to access it again. Make sure you properly record this info)
+1. If you do not already have your Blockchain.info recovery seed/phrase you will need to login to your Blockchain.info account and navigate to the 'Security Center' and then click on the 'Phrase Backup' Option under Level 1 (**Note:** Once you backup the recovery phrase you will not be able to access it again. Make sure you properly record this info)
 1. If you have more than 1 wallet in your blockchain.info account you will need to determine which wallet contains the address you want to recover.
  1. In blockchain.info's wallet go to 'Settings-> Addresses'. You will see all your wallets listed by name. 
  1. If you only have 1 then your Account number for step 6 is 0. If you have more than 1 then use the 'Manage Address' button to display the addresses within each wallet until you find the wallet that contains the address you want to recover/import into Omniwallet. 
  1. Count down the list of wallets starting with 0 for the first/'My Bitcoin Wallet' and when you reach the wallet that has the address make note of its number. This will be the account number for step 6. 
-1. Once you have your recovery phrase you will need access to the [Bip39 generator](https://github.com/dcpos/bip39)
+1. Once you have your recovery phrase you will need access to the [Bip39 generator](https://github.com/iancoleman/bip39)
  1. We recommend you download the 'bip39-standalone.html' file directly from github to thumbdrive
 1. On your offline machine access/open/load the 'bip39-standalone.html' file
 1. Enter your Blockchain.info recovery phrase/seed in the webpage next to 'BIP39 Mnemonic'
