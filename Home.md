@@ -13,6 +13,7 @@ Guides and Information
   * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-Qt---Bitcoin-Core-and-importing-to-Omniwallet.org)
   * [Exporting a Private Key from Blockchain.info and Importing to Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-Private-Key-from-Blockchain.info-and-Importing-to-Omniwallet.org)
   * [Recovering funds stuck on a Trezor or Electrum address](https://github.com/OmniLayer/omniwallet/wiki/Recovering-funds-stuck-on-a-Trezor-or-Electrum-address)
+  * [Recovering Funds from a Segwit Address](https://github.com/OmniLayer/omniwallet/wiki/Recovering-funds-from-a-Segwit-Address)
 * Private Keys (Importing/Exporting/Backups/Conversions)
   * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
   * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
