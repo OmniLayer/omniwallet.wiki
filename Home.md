@@ -9,7 +9,7 @@ Guides and Information
   * [Securing your Login with a compatible MFA Device](https://github.com/OmniLayer/omniwallet/wiki/How-to-add-a-compatible-MFA-Device-to-your-account-and-secure-your-Login)
   * [Using the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/using-the-omnidex)
   * [Setting Mining Fee](https://github.com/OmniLayer/omniwallet/wiki/How-to-adjust-the-miner-fee)
-* Recovering Tokens from other wallets
+* Recovering Tokens from other wallets/addresses
   * [Exporting a private key from BitcoinQT/BitcoinCore and Importing into Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-a-private-key-from-Bitcoin-Qt---Bitcoin-Core-and-importing-to-Omniwallet.org)
   * [Exporting a Private Key from Blockchain.info and Importing to Omniwallet.org](https://github.com/OmniLayer/omniwallet/wiki/Exporting-Private-Key-from-Blockchain.info-and-Importing-to-Omniwallet.org)
   * [Recovering funds stuck on a Trezor or Electrum address](https://github.com/OmniLayer/omniwallet/wiki/Recovering-funds-stuck-on-a-Trezor-or-Electrum-address)
