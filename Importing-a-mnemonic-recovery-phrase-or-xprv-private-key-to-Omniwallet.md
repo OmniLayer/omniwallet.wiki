@@ -12,5 +12,6 @@ At the moment Omniwallet does not natively support importing Mnemonic recovery p
 1. Once you have select the appropriate 'Derivation Path' and updated any applicable path configuration details scroll down to the 'Derived Addresses' section
 1. You should see a list of addresses, public keys and private keys which should match the list of addresses used by your wallet. 
 1. Find the corresponding address you wish to import and copy the private key from the 'Private Key' column
-1. You may now follow these instructions to [Import a private key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
+1. If your address starts with `1` you may now follow these instructions to [Import a private key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
+1. If your address starts with `3` please continue on to our article about [Recovering Funds from a Segwit Address](https://github.com/OmniLayer/omniwallet/wiki/Recovering-funds-from-a-Segwit-Address)
 
