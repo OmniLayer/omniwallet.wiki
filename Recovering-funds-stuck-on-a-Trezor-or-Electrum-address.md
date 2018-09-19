@@ -49,7 +49,7 @@ Your-Omni-Protocol-Enabled-Recovery-Destination-address, 0.00000546
 * If everything checks out so far, click the 'Sign' Button
    * Now Rerun/Recheck Everything you just did from the previous step after the transaction has been 'signed'
      * **WARNING** This is the last chance ot check. If you see ANY OTHER ADDRESS except `TheAddressYourTokensAreStuckOnDisplayedHere` under the `YouOmniEnabledRecover/DestiantionAddresshere` immediately STOP and contact us for further assistance. Failure to stop could cause your funds to be sent somewhere unrecoverable. **WARNING**
-* (Optional) If you are uncomfortable or unsure of anything you have done then **BEFORE**broadcasting the final tx contact the Omni Foundation support team for additional assistance/review
+* (Optional) If you are uncomfortable or unsure of anything you have done then **BEFORE** broadcasting the final tx contact the Omni Foundation support team for additional assistance/review
    * Include a screenshot of the final signed tx, as well as confirming what address your funds are stuck on and what address you wish to recover/send them to
 * If everything still checks out click 'Broadcast' to complete the process
 
