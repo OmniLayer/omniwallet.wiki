@@ -1,2 +1,0 @@
-[omni wallet](https://www.omniwallet.org/dex/overview)
-s٪'[Indexdata | Cryptography is fun ¡ especially when you add Art to IT](https://drive.google.com/file/d/18trPDp_ADlseyqhtkcWYSZj4iWKgrLQW/view?usp=drivesdk)
