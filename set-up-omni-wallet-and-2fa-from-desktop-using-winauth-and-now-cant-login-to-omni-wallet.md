@@ -1,1 +1,0 @@
-set up omni wallet and 2fa from desktop using winauth and now cant login to omni wallet. set up 2fa (all the prompts were ok) and now omniwallet doesn't recongize the 2fa code(it didnt' work from the start). what do i do?
