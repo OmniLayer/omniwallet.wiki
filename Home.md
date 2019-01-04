@@ -16,6 +16,7 @@ Guides and Information
   * [Recovering Funds from a Segwit Address](https://github.com/OmniLayer/omniwallet/wiki/Recovering-funds-from-a-Segwit-Address)
   * [Recovering Funds from BitPay/Copay wallets](https://github.com/OmniLayer/omniwallet/wiki/Finding-and-Exporting-your-private-key-from-Bitpay-Copay)
   * [Recovering Funds from imToken wallets](https://github.com/OmniLayer/omniwallet/wiki/Recovering-Funds-from-imToken-wallets)
+  * [Recovering Funds from Bread Wallet](https://github.com/OmniLayer/omniwallet/wiki/Recovering-Funds-from-bread-wallet)
 * Private Keys (Importing/Exporting/Backups/Conversions)
   * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
   * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
