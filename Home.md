@@ -4,7 +4,7 @@ Guides and Information
 
 * Getting Started
   * [Creating a new wallet](https://github.com/OmniLayer/omniwallet/wiki/Creating-a-new-Wallet)
-  * [What is a Wallet ID](https://github.com/OmniLayer/omniwallet/wiki/wallet-id)
+  * [What is a Wallet ID](https://github.com/OmniLayer/omniwallet/wiki/Wallet-ID)
   * [Understanding Property Names and IDs on the OmniDex](https://github.com/OmniLayer/omniwallet/wiki/Understanding-Property-Names-and-IDs-on-the-OmniDex)
   * [Creating/Using an Armory Offline Address](https://github.com/OmniLayer/omniwallet/wiki/Armory-Offline-Addresses)
   * [Securing your Login with a compatible MFA Device](https://github.com/OmniLayer/omniwallet/wiki/How-to-add-a-compatible-MFA-Device-to-your-account-and-secure-your-Login)
