@@ -3,7 +3,7 @@ If you have a Backup file created from Omniwallet you can use it to import all t
 Steps to Import/Restore your wallet:
 
 1. Login to your Omniwallet
-1. Navigate to the 'My Addresses' page
+1. Navigate to the 'Overview' page in 'My Wallet'
 1. Click 'Wallet Options' -> 'Import Wallet'
 1. Select the backup file you previously created/saved
 1. Click 'Import Wallet'
