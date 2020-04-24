@@ -1,8 +1,8 @@
-While the Omni Protocol does support the use of Segwit addresses, the development of support within Omniwallet is not yet complete. If you have accidentally sent your funds to a segwit address and wish to recover/return them we have put together the following steps which can be used as an interim option.
+While the Omni Protocol does support the use of Segwit addresses, the development of support within Omniwallet is not yet complete. If you have accidentally sent an Omni Protocol token to a segwit address and wish to recover/return them we have put together the following steps which can be used as an interim option.
 
 ### Required Tools: 
 * Electrum wallet https://electrum.org
-* Private key for your segwit address
+* Private key for your segwit address that holds the Omni protocol Tokens you wish to recover
 
 ### Steps: 
 #### Importing Your address into Electrum
