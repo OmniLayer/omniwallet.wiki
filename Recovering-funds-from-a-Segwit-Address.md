@@ -22,10 +22,10 @@ The following steps were taken from the [electrum article on this topic](https:/
 * Make sure you have about 0.001 BTC on the address you need to recover/send the tokens from (Important, it has to be on the same address your the tokens are on otherwise it will not work)
 * If you do not have an "Addresses" Tab displayed in your Electrum window goto the menu "Wallet->Addresses" to enable the address tab.
 * On the Addresses tab, "Freeze" EVERY Address that has a BTC balance EXCEPT the Address you are recovering from (right click the address and choose freeze)
-* Go to electrum settings window and open the preferences. 
-  * Go to the "Fees" tab and make sure "Use Dynamic Fee's" is checked
+* Go to Electrum "Tools" menu and select "Preferences". 
+  * Go to the "Fees" tab and make sure "Fee Estimation" is set to "ETA"
   * Go to the "Transactions" tab and make sure to UNCHECK both "use change address" and "use multiple change addresses"
-  * Next go to the 'Appearance' tab and change Base Units to 'BTC' . You can revert all these settings later if you want. 
+  * Next go to the "Appearance" tab and change Base Units to 'BTC' . You can revert all these settings later if you want. 
 * Go to the 'Tools-> Pay To Many' option. 
   * Carefully Paste in the following two lines
     * Ensure the OP_RETURN line is not changed/modified
