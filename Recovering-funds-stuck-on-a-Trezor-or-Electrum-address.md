@@ -37,7 +37,7 @@ Your-Omni-Protocol-Enabled-Recovery-Destination-address, 0.00000546
 * Click the 'Pay' button and Adjust the fee's tab for desired confirmation speed (~5 blocks should be good) then click 'Finalize'
 * Review the transaction for the following key points (example image displayed below)
    * Under Inputs:
-     * 'TheAddressYourTokensAreStuckOn' will be highlighted and displayed (there may be more than 1 inputs for that address, that is ok)
+     * `TheAddressYourTokensAreStuckOn` will be highlighted and displayed (there may be more than 1 inputs for that address, that is ok)
    * Under Outputs
      * First, you should see `SCRIPT 6f6d6e690000000401           0.` displayed
      * Next, you should see `YouOmniEnabledRecover/DestiantionAddresshere   0.00000546` displayed 
