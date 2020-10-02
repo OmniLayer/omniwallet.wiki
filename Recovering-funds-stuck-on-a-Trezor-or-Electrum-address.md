@@ -25,7 +25,7 @@ This disrupts the normal flow of Omni protocol transactions and will cause your 
 * On the Addresses tab, "Freeze" EVERY Address that has a BTC balance EXCEPT the Address you are recovering from (right click the address and choose freeze)
 * Go to electrum settings window and open the preferences. 
   * Go to the "Transactions" tab and make sure to UNCHECK both "use change address" and "use multiple change addresses"
-  * Next go to the 'Appearance' tab and change Base Units to 'BTC' . You can revert all these settings later if you want. 
+  * Next go to the 'General' tab and change Base Units to 'BTC' . You can revert all these settings later if you want. 
 * Go to the 'Tools-> Pay To Many' option. 
   * Carefully Paste in the following two lines
     * Ensure the OP_RETURN line is not changed/modified
