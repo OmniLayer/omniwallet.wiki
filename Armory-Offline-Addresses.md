@@ -1,5 +1,5 @@
 ## Armory Version 
-**Note:** The following feature will only work with **Armory Version 0.93.3 or greater**.
+**Note:** The following feature will only work with **Armory Version 0.96.5 or greater**.
 Earlier versions of Armory will not be able to recognize the unsigned transaction created below. 
 
 ## Adding an Armory Offline Address
