@@ -1,12 +1,14 @@
-## Using Send All to recover tokens stuck on a Trezor/Electrum Address
+## Using Send All to recover tokens stuck on a Trezor/Ledger/Electrum Address
 The Omni protocol has a special send type called 'Send All' Which will sweep any and all tokens of a given ecosystem (Production or Test ecosystems) from one address to another specified address. 
 Since Electrum has support for Recovering Trezor hardware wallet seeds we can use Electrum to create this special transaction which will recover/sweep all the stuck funds to an address of your choosing. 
 
-**Note**: Electrum may be able to use recovery seeds from other wallets but at the time of this writing only Trezor is known. Please Proceed with caution
+**Note**: Electrum may be able to use recovery seeds from other wallets but at the time of this writing only Trezor and Ledger are known. Please Proceed with caution
 
-### If your funds are on a Trezor address
-In order to recover funds from your Trezor you will need to use electrum. 
-It has support for restoring and using your backup seed. Please see this article for the initial setup process and then proceed below: https://www.buybitcoinworldwide.com/wallets/trezor/#how-to-use-trezor-with-electrum
+### If your funds are on a Trezor/Ledger address
+In order to recover funds from your Trezor/Ledger you will need to use electrum. 
+It has support for hardware wallets. 
+
+ * Create a new electrum wallet and choose the option to restore/link it to a hardware wallet. Connect your Ledger/Trezor device and follow the Electrum instructions to connect/link the two together. Once completed make sure the address you are recovering from is displayed.
 
 ### If your funds are on an Electrum 2FA address. Multisig Special Preparation Step (Generally if your Electrum Address starts with 3)
 Electrum wallets that use 2FA or a third party Multisig signing service will automatically 'append' an address onto your transaction before sending it. 
@@ -16,7 +18,7 @@ This disrupts the normal flow of Omni protocol transactions and will cause your 
 
 ### Recover Tokens using Electrum
 **IMPORTANT! IMPORTANT! IMPORTANT!**
- If your Electrum wallet is 2FA/Multisig/uses a third party signing service you MUST perform the 'Electrum 2FA/Multisig Special Preparation Step' first otherwise your funds could be permantly lost. 
+ If your Electrum wallet is 2FA/Multisig/uses a third party signing service you MUST perform the 'Electrum 2FA/Multisig Special Preparation Step' first otherwise your funds could be permanently lost. 
 
 * **Prerequisite**: The following recovery method utilizes the Omni Protocol 'sendall' transaction which may not be supported by some exchanges. Unless you know what you are doing you should create (or login) to your Omniwallet.org account and use an address that was created by or imported with a private key into your Omniwallet for the recovery destination below. (These addresses are displayed in your Omniwallet account with a 'padlock' next to them)
 
