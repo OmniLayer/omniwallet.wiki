@@ -20,6 +20,7 @@ Guides and Information
   * [Recovering Funds from BRD Wallet](https://github.com/OmniLayer/omniwallet/wiki/Recovering-Omni-Protocol-Funds-accidentally-sent-to-a-BRD-Wallet)
 * Private Keys (Importing/Exporting/Backups/Conversions)
   * [Importing a Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-a-Private-Key-into-Omniwallet.org)
+  * [Importing an Encrypted Private Key into Omniwallet](https://github.com/OmniLayer/omniwallet/wiki/Importing-an-encrypted-Private-Key-into-Omniwallet.org)
   * [How do i Backup/export my wallet / access my private keys](https://github.com/OmniLayer/omniwallet/wiki/How-do-I-Backup%5CExport-my-wallet-%5C-access-my-private-keys%3F)
   * [How do i Import / Restore a wallet backup](https://github.com/OmniLayer/omniwallet/wiki/How-do-i-Import---Restore-a-wallet-backup%3F)
   * [Converting between Compressed and Uncompressed Addresses and Private Keys](https://github.com/OmniLayer/omniwallet/wiki/Converting-between-Compressed-and-Uncompressed-Addresses-and-Private-Keys)
