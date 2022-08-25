@@ -47,7 +47,7 @@ Your-Omni-Protocol-Enabled-Recovery-Destination-address, 0.00000546
        * This last field is a change output and optional depending on how much BTC your address has/spends creating this tx
      * **WARNING** If you see ANY OTHER ADDRESS except `TheAddressYourTokensAreStuckOnDisplayedHere` under the `YouOmniEnabledRecover/DestiantionAddresshere` immediately STOP and contact us for further assistance. Failure to stop could cause your funds to be sent somewhere unrecoverable. **WARNING**
    * ![Electrum Preview](https://github.com/OmniLayer/omniwallet/raw/master/www/assets/img/guides/electrum/preview.png)
-* If everything checks out so far, click the 'Sign' Button
+* If everything checks out so far, click the 'Sign' or 'Finalize' Button
    * Now Rerun/Recheck Everything you just did from the previous step after the transaction has been 'signed'
      * **WARNING** This is the last chance to check. If you see ANY OTHER ADDRESS except `TheAddressYourTokensAreStuckOnDisplayedHere` under the `YouOmniEnabledRecover/DestiantionAddresshere` immediately STOP and contact us for further assistance. Failure to stop could cause your funds to be sent somewhere unrecoverable. **WARNING**
 * (Optional) If you are uncomfortable or unsure of anything you have done then **BEFORE** broadcasting the final tx contact the Omni Foundation support team for additional assistance/review
