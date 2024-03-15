@@ -23,20 +23,23 @@ This disrupts the normal flow of Omni protocol transactions and will cause your 
 * **Prerequisite**: The following recovery method utilizes the Omni Protocol 'sendall' transaction which may not be supported by some exchanges. Unless you know what you are doing you should create (or login) to your Omniwallet.org account and use an address that was created by or imported with a private key into your Omniwallet for the recovery destination below. (These addresses are displayed in your Omniwallet account with a 'padlock' next to them)
 
 * Make sure you have about 0.001 BTC on the address you need to recover/send the tokens from (Important, it has to be on the same address your the tokens are on otherwise it will not work)
-* If you do not have an "Addresses" Tab displayed in your Electrum window goto the menu "Wallet->Addresses" to enable the address tab.
+* If you do not have an "Addresses" Tab displayed in your Electrum window goto the menu "View->Addresses" to enable the address tab.
 * On the Addresses tab, "Freeze" EVERY Address that has a BTC balance EXCEPT the Address you are recovering from (right click the address and choose freeze)
-* Go to electrum settings window and open the preferences. 
-  * Go to the "Transactions" tab and make sure to UNCHECK both "use change address" and "use multiple change addresses"
-  * Next go to the 'General' tab and change Base Units to 'BTC' . You can revert all these settings later if you want. 
-* Go to the 'Tools-> Pay To Many' option. 
-  * Carefully Paste in the following two lines
+* Go to electrum Tools menu and open the preferences.   
+  * Go to the 'Units' tab and change Base Units to 'BTC' . You can revert all these settings later if you want. 
+* Go to 'View' and enable 'Console'
+  * Click on the 'Console' tab to activate and then click on the message to acknowledge and hide it and reveal the console interface
+  * In the console window enter the command  `wallet.use_change=False`
+    * Note: This setting will automatically reset after electrum is closed/reopened but you can immediately revert this with the command `wallet.use_change=True` after the recovery process is complete. 
+* Go to the 'Send' Tab and click on the Screwdriver & Wrench Icon in the top right corder and enable the 'Pay To Many' option. 
+  * On the Send tab Carefully Paste in the following two lines
     * Ensure the OP_RETURN line is not changed/modified
     * Ensure you replace `Your-Omni-Protocol-Enabled-Recovery-Destination-address` with your actual recovery destination address:
 ```
-OP_RETURN 6f6d6e690000000401, 0
+script(OP_RETURN 6f6d6e690000000401), 0
 Your-Omni-Protocol-Enabled-Recovery-Destination-address, 0.00000546
 ```
-* Click the 'Pay' button and Adjust the fee's tab for desired confirmation speed (~5 blocks should be good) then click 'Finalize'
+* Click the 'Pay' button and Adjust the fee's tab for desired confirmation speed (~5 blocks should be good) then click 'Preview'
 * Review the transaction for the following key points (example image displayed below)
    * Under Inputs:
      * `TheAddressYourTokensAreStuckOn` will be highlighted and displayed (there may be more than 1 inputs for that address, that is ok)
@@ -47,7 +50,7 @@ Your-Omni-Protocol-Enabled-Recovery-Destination-address, 0.00000546
        * This last field is a change output and optional depending on how much BTC your address has/spends creating this tx
      * **WARNING** If you see ANY OTHER ADDRESS except `TheAddressYourTokensAreStuckOnDisplayedHere` under the `YouOmniEnabledRecover/DestiantionAddresshere` immediately STOP and contact us for further assistance. Failure to stop could cause your funds to be sent somewhere unrecoverable. **WARNING**
    * ![Electrum Preview](https://github.com/OmniLayer/omniwallet/raw/master/www/assets/img/guides/electrum/preview.png)
-* If everything checks out so far, click the 'Finalize' Button then the 'Sign' Button
+* If everything checks out so far, click the 'Sign' Button
    * Now Rerun/Recheck Everything you just did from the previous step after the transaction has been 'signed'
      * **WARNING** This is the last chance to check. If you see ANY OTHER ADDRESS except `TheAddressYourTokensAreStuckOnDisplayedHere` under the `YouOmniEnabledRecover/DestiantionAddresshere` immediately STOP and contact us for further assistance. Failure to stop could cause your funds to be sent somewhere unrecoverable. **WARNING**
 * (Optional) If you are uncomfortable or unsure of anything you have done then **BEFORE** broadcasting the final tx contact the Omni Foundation support team for additional assistance/review
