@@ -4,13 +4,29 @@ Since Electrum has support for Recovering Trezor hardware wallet seeds we can us
 
 **Note**: Electrum may be able to use recovery seeds from other wallets but at the time of this writing only Trezor and Ledger are known. Please Proceed with caution
 
-### If your funds are on a Trezor/Ledger address
+### Determine the type of wallet you are recovering from:
+Trezor/Ledger/Electrum 2FA/Other via recovery phrase/word/seed
+
+#### If your funds are on a Trezor/Ledger address or you have a recovery phrase/word/seed
 In order to recover funds from your Trezor/Ledger you will need to use electrum. 
 It has support for hardware wallets. 
 
- * Create a new electrum wallet and choose the option to restore/link it to a hardware wallet. Connect your Ledger/Trezor device and follow the Electrum instructions to connect/link the two together. Once completed make sure the address you are recovering from is displayed.
+ * Create a new electrum wallet
+ * Select `Standard wallet`
+ * Choose the option to `Use a hardware device` or `I already have a seed`
+   * `Use a hardware device` : make sure your hardware wallet is connected/unlocked/open on Bitcoin app. 
+     * Follow the instructions to connect the device and confirm the details. 
+     * Note if you have issues linking the hardware wallet directly to Electrum please use the `I already have a seed` option
+   * `I already have a seed` : Enter your hardware wallets 12 or 24 word recovery phrase and click next
+ * On the `Script type and Derivation path` menu 
+   * For the script type:
+     * `legacy` : If the address you are recovering from starts with a 1
+     * `p2sh-segwit` : If the address you are recovering from starts with a 3
+   * For the Derivation Path:
+     * You should be able to leave/use the standard derivation path however please double check with your specific hardware wallet settings to ensure you did not setup something special/different. 
+ * Once you have completed one of the steps above make sure the address you are recovering from is visible/displayed in Electrum `Addresses` window.
 
-### If your funds are on an Electrum 2FA address. Multisig Special Preparation Step (Generally if your Electrum Address starts with 3)
+#### If your funds are on an Electrum 2FA address. Multisig Special Preparation Step (Some Electrum Addresses that start with 3)
 Electrum wallets that use 2FA or a third party Multisig signing service will automatically 'append' an address onto your transaction before sending it. 
 This disrupts the normal flow of Omni protocol transactions and will cause your funds to be sent somewhere undesired so you must take the following special preparation steps to ensure funds are not sent somewhere unexpected and permanently lost. 
 
@@ -39,6 +55,8 @@ This disrupts the normal flow of Omni protocol transactions and will cause your 
 script(OP_RETURN 6f6d6e690000000401), 0
 Your-Omni-Protocol-Enabled-Recovery-Destination-address, 0.00000546
 ```
+      **Note:** The minimum amount of BTC required to be sent to Your-Omni-Protocol-Enabled-Recovery-Destination-address in a recovery transaction is 0.00000546, 
+      however if you wish to send more BTC to this address along with the recovered funds you may increase this accordingly. However this value should never be set lower than 0.00000546 BTC
 * Click the 'Pay' button and Adjust the fee's tab for desired confirmation speed (~5 blocks should be good) then click 'Preview'
 * Review the transaction for the following key points (example image displayed below)
    * Under Inputs:
