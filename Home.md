@@ -44,3 +44,4 @@ Guides and Information
   * [Help, my password isn't working and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-my-password-isn't-working--I-can't-login)
   * [Help, my MFA code isn't working and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-my-mfa-code-isn't-working--I-can't-login)
   * [Help, my MFA device is lost/broken and I can't login!](https://github.com/OmniLayer/omniwallet/wiki/Help,-my-MFA-device-is-lost-broken-and-I-can't-login)
+  * [Bump the fee on a Bitcoin Tx using electrum](https://github.com/OmniLayer/omniwallet/wiki/bump-the-fee-on-btc-tx-using-electrum)
